@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1224" />
+    <meta
+      name="description"
+      content="N LUX 359 brings AI search, research, learning and creation into one intelligent platform."
+    />
+    <title>N LUX 359 — Intelligence Without Limits</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar" id="top">
+      <a class="brand" href="#top" aria-label="N LUX 359 home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <defs>
+              <linearGradient id="brandGradient" x1="4" y1="38" x2="40" y2="5">
+                <stop offset="0" stop-color="#2878ff" />
+                <stop offset="1" stop-color="#8757f5" />
+              </linearGradient>
+            </defs>
+            <path d="M8 34V10l9 14V10h19l-9 10H20l16 14H27L8 10" fill="url(#brandGradient)" />
+            <circle cx="34" cy="9" r="3" fill="#24d5d0" />
+          </svg>
+        </span>
+        <span class="brand-name">N LUX <b>359</b></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="active" href="#top">Home</a>
+        <a href="#search">Search</a>
+        <a href="#research">Research</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.6 15.2A8.8 8.8 0 018.8 3.4 8.8 8.8 0 1020.6 15.2z" />
+          </svg>
+        </button>
+        <button class="language-button" type="button" aria-label="Choose language">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3.5 12h17M12 3c2.5 2.5 3.7 5.5 3.7 9S14.5 18.5 12 21c-2.5-2.5-3.7-5.5-3.7-9S9.5 5.5 12 3z" />
+          </svg>
+          <span>EN</span>
+        </button>
+        <a class="sign-in" href="app.html">Sign In</a>
+        <a class="primary-button nav-cta" href="app.html">Get Started</a>
+        <button class="menu-button" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="search">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> One platform. Endless possibilities.</div>
+          <h1>INTELLIGENCE<br /><em>WITHOUT LIMITS.</em></h1>
+          <p>
+            Discover a smarter way to search, learn, research, create and solve problems.
+            N LUX 359 brings the world's knowledge into one intelligent workspace.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button large" href="#get-started">
+              Get Started
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </a>
+            <a class="secondary-button large" href="#features">
+              Explore Features
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M5 12l5 5 5-5" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="N LUX AI workspace preview">
+          <div class="orbital orbital-one"></div>
+          <div class="orbital orbital-two"></div>
+          <div class="visual-grid"></div>
+
+          <div class="ai-core">
+            <div class="core-rings"></div>
+            <div class="core-logo">
+              <svg viewBox="0 0 44 44" aria-hidden="true">
+                <path d="M8 34V10l9 14V10h19l-9 10H20l16 14H27L8 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="prompt-card card-back card-back-left">
+            <span class="mini-icon purple">
+              <svg viewBox="0 0 24 24"><path d="M4 19V5l8 14 8-14v14" /></svg>
+            </span>
+            <div><b>Deep Research</b><small>Evidence-led reports</small></div>
+          </div>
+          <div class="prompt-card card-back card-back-right">
+            <span class="mini-icon cyan">
+              <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.7 5.7l12.6 12.6M18.3 5.7L5.7 18.3" /></svg>
+            </span>
+            <div><b>Scientific Labs</b><small>Explore complex ideas</small></div>
+          </div>
+
+          <div class="search-panel">
+            <div class="panel-top">
+              <div class="panel-status"><span></span> N LUX AI</div>
+              <button type="button" aria-label="More options">•••</button>
+            </div>
+            <label class="prompt-box">
+              <textarea id="heroPrompt" rows="2" placeholder="Ask anything, create something..."></textarea>
+            </label>
+            <div class="prompt-tools">
+              <div>
+                <button type="button" aria-label="Attach file">
+                  <svg viewBox="0 0 24 24"><path d="M8.5 12.5l6.6-6.6a3 3 0 114.2 4.2l-8.9 8.9a5 5 0 01-7.1-7.1l9.4-9.4" /></svg>
+                </button>
+                <button type="button" aria-label="Attach image">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" /><circle cx="8.5" cy="9" r="1.5" /><path d="M3 17l5-5 4 4 3-3 7 7" /></svg>
+                </button>
+                <button type="button" aria-label="Use voice">
+                  <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3" /><path d="M5 11a7 7 0 0014 0M12 18v3M8 21h8" /></svg>
+                </button>
+              </div>
+              <button class="send-button" id="sendPrompt" type="button" aria-label="Send prompt">
+                <svg viewBox="0 0 20 20"><path d="M10 16V4M5 9l5-5 5 5" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="activity-strip" aria-label="Popular activities">
+        <button type="button" data-prompt="Ask N LUX AI">
+          <span class="activity-icon blue"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.8H21l-5.5 4 2.1 6.7L12 16.6l-5.6 3.9 2.1-6.7-5.5-4h6.8z" /></svg></span>
+          <span><b>Ask N LUX AI</b><small>Get instant answers</small></span>
+        </button>
+        <button type="button" data-prompt="Start a deep research project">
+          <span class="activity-icon purple"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" /><path d="M14.5 14.5L21 21M10 7v6M7 10h6" /></svg></span>
+          <span><b>Deep Research</b><small>Investigate with sources</small></span>
+        </button>
+        <button type="button" data-prompt="Help me learn a new subject">
+          <span class="activity-icon cyan"><svg viewBox="0 0 24 24"><path d="M3 6l9-3 9 3-9 3-9-3zM6 8v7c3 3 9 3 12 0V8M21 6v8" /></svg></span>
+          <span><b>Learn</b><small>Build real understanding</small></span>
+        </button>
+        <button type="button" data-prompt="Analyse this document">
+          <span class="activity-icon gold"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7" /></svg></span>
+          <span><b>Analyse a Document</b><small>Extract key insights</small></span>
+        </button>
+        <button type="button" data-prompt="Create an image">
+          <span class="activity-icon pink"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" /><circle cx="8.5" cy="9" r="1.5" /><path d="M3 17l5-5 4 4 3-3 7 7" /></svg></span>
+          <span><b>Create an Image</b><small>Turn ideas into visuals</small></span>
+        </button>
+      </section>
+
+      <section class="capabilities" id="features">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> Built for every ambition</div>
+            <h2>One intelligence.<br />Every possibility.</h2>
+          </div>
+          <p>
+            From first question to finished project, N LUX 359 provides the tools to think,
+            learn and create at a higher level.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card featured">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" /><path d="M14.5 14.5L21 21M10 7v6M7 10h6" /></svg>
+            </div>
+            <div class="feature-number">01</div>
+            <h3>AI Search</h3>
+            <p>Find clear answers across general knowledge, academia, science and current events.</p>
+            <a href="#search">Explore search <span>→</span></a>
+            <div class="feature-visual search-visual">
+              <div class="mock-search"><span></span><b>How does quantum computing work?</b></div>
+              <div class="mock-answer"><i></i><i></i><i></i></div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon purple">
+              <svg viewBox="0 0 24 24"><path d="M4 19V5l8 14 8-14v14" /></svg>
+            </div>
+            <div class="feature-number">02</div>
+            <h3>Deep Research</h3>
+            <p>Plan investigations, compare sources and turn evidence into structured reports.</p>
+            <a href="#research">Start research <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon cyan">
+              <svg viewBox="0 0 24 24"><path d="M3 6l9-3 9 3-9 3-9-3zM6 8v7c3 3 9 3 12 0V8M21 6v8" /></svg>
+            </div>
+            <div class="feature-number">03</div>
+            <h3>Learning Centre</h3>
+            <p>Study across international curricula with notes, tutoring and adaptive practice.</p>
+            <a href="#learning">Start learning <span>→</span></a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon gold">
+              <svg viewBox="0 0 24 24"><path d="M4 20V4h16v16zM8 16l3-3 2 2 4-5M8 8h3" /></svg>
+            </div>
+            <div class="feature-number">04</div>
+            <h3>Creation Studio</h3>
+            <p>Create documents, presentations, visuals and other digital work from a single idea.</p>
+            <a href="#creation">Create now <span>→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="research-section" id="research">
+        <div class="research-copy">
+          <div class="eyebrow"><span></span> Research with rigour</div>
+          <h2>Move from question<br />to evidence.</h2>
+          <p>
+            Build a research plan, discover relevant sources and organise findings without losing sight
+            of the central question.
+          </p>
+          <ul>
+            <li><span>✓</span> Multi-step research planning</li>
+            <li><span>✓</span> Source comparison and extraction</li>
+            <li><span>✓</span> Structured reports and references</li>
+          </ul>
+          <a class="text-link" href="#research">Explore Deep Research <span>→</span></a>
+        </div>
+        <div class="research-demo">
+          <div class="demo-toolbar">
+            <div><span class="demo-dot blue-dot"></span><b>Research Workspace</b></div>
+            <button type="button">Export</button>
+          </div>
+          <div class="demo-body">
+            <aside>
+              <span class="active"><i>1</i> Research question</span>
+              <span><i>2</i> Find sources</span>
+              <span><i>3</i> Compare evidence</span>
+              <span><i>4</i> Write report</span>
+            </aside>
+            <div class="demo-content">
+              <small>RESEARCH QUESTION</small>
+              <h3>How does renewable energy shape<br />long-term economic development?</h3>
+              <div class="source-row">
+                <div class="source-card"><span>01</span><b>Policy report</b><small>Multiple sources</small></div>
+                <div class="source-card"><span>02</span><b>Academic study</b><small>Peer-reviewed</small></div>
+                <div class="source-card"><span>03</span><b>Market analysis</b><small>Recent data</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span> Choose your capability</div>
+            <h2>Plans for every<br />kind of ambition.</h2>
+          </div>
+          <div class="billing-toggle" aria-label="Billing period">
+            <button class="active" type="button" data-period="monthly">Monthly</button>
+            <button type="button" data-period="yearly">Yearly <span>Save</span></button>
+          </div>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <span class="plan-name">FREE</span>
+            <div class="price"><b>$0</b><small>/ month</small></div>
+            <p>Explore the essentials and start learning.</p>
+            <a class="plan-button" href="#get-started">Get Started</a>
+            <ul>
+              <li>Essential AI assistance</li>
+              <li>Limited daily searches</li>
+              <li>Document analysis</li>
+              <li>Learning tools</li>
+            </ul>
+          </article>
+          <article class="price-card premium">
+            <div class="popular">MOST POPULAR</div>
+            <span class="plan-name">PREMIUM</span>
+            <div class="price"><b data-monthly="$12" data-yearly="$10">$12</b><small>/ month</small></div>
+            <p>Unlock higher limits and advanced workspaces.</p>
+            <a class="plan-button" href="#get-started">Choose Premium</a>
+            <ul>
+              <li>Expanded AI usage</li>
+              <li>Deep Research workspace</li>
+              <li>Vision, voice and code tools</li>
+              <li>Image and document creation</li>
+            </ul>
+          </article>
+          <article class="price-card">
+            <span class="plan-name">ENTERPRISE</span>
+            <div class="price"><b>Custom</b></div>
+            <p>Secure solutions for teams and institutions.</p>
+            <a class="plan-button" href="mailto:enterprise@nlux359.com">Contact Sales</a>
+            <ul>
+              <li>Organisation-wide access</li>
+              <li>Advanced administration</li>
+              <li>Custom security controls</li>
+              <li>Dedicated support</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta" id="get-started">
+        <div class="cta-orb"></div>
+        <div>
+          <div class="eyebrow"><span></span> Begin with a question</div>
+          <h2>Your next breakthrough<br />starts here.</h2>
+        </div>
+        <a class="primary-button large" href="#top">
+          Create Your Account
+          <svg viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <path d="M8 34V10l9 14V10h19l-9 10H20l16 14H27L8 10" fill="url(#brandGradient)" />
+          </svg>
+        </span>
+        <span class="brand-name">N LUX <b>359</b></span>
+      </a>
+      <p>INTELLIGENCE WITHOUT LIMITS.</p>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#top">Privacy</a>
+        <a href="#top">Terms</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

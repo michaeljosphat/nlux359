@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1224" />
+    <title>N LUX 359 Workspace</title>
+    <link rel="stylesheet" href="app.css" />
+    <link rel="stylesheet" href="app-interactions.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand app-brand" href="index.html" aria-label="N LUX 359 home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44">
+            <defs><linearGradient id="brandGradient" x1="4" y1="38" x2="40" y2="5"><stop offset="0" stop-color="#2878ff"/><stop offset="1" stop-color="#8757f5"/></linearGradient></defs>
+            <path d="M8 34V10l9 14V10h19l-9 10H20l16 14H27L8 10" fill="url(#brandGradient)"/>
+          </svg>
+        </span>
+        <span class="brand-name">N LUX <b>359</b></span>
+      </a>
+
+      <nav class="side-nav" aria-label="Workspace navigation">
+        <button class="nav-item active" data-view="home" type="button"><span class="nav-icon">⌂</span><span>Home</span></button>
+        <button class="nav-item" data-view="search" type="button"><span class="nav-icon">⌕</span><span>N LUX Search</span></button>
+        <button class="nav-item" data-view="documents" type="button"><span class="nav-icon">▤</span><span>Documents</span></button>
+        <button class="nav-item" data-view="research" type="button"><span class="nav-icon">◎</span><span>Deep Research</span></button>
+        <button class="nav-item" data-view="learning" type="button"><span class="nav-icon">◆</span><span>Learning Centre</span></button>
+        <button class="nav-item" data-view="creation" type="button"><span class="nav-icon">✦</span><span>Creation Studio</span></button>
+        <button class="nav-item" data-view="projects" type="button"><span class="nav-icon">▦</span><span>Project Manager</span></button>
+        <button class="nav-item" data-view="vision" type="button"><span class="nav-icon">◉</span><span>Vision</span></button>
+        <button class="nav-item" data-view="code" type="button"><span class="nav-icon">&lt;/&gt;</span><span>Code</span></button>
+        <button class="nav-item" data-view="data" type="button"><span class="nav-icon">▥</span><span>Data Analytics</span></button>
+        <button class="nav-item" data-view="labs" type="button"><span class="nav-icon">⚗</span><span>Scientific Labs</span></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-view="settings" type="button"><span class="nav-icon">⚙</span><span>Settings</span></button>
+        <button class="nav-item" data-view="help" type="button"><span class="nav-icon">?</span><span>Help & Support</span></button>
+        <div class="profile-mini">
+          <span class="avatar">AM</span>
+          <div><b>Alex Morgan</b><small>Free plan</small></div>
+          <button type="button" aria-label="Profile menu">•••</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="workspace-header">
+        <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation">☰</button>
+        <div class="global-search">
+          <span>⌕</span>
+          <input id="globalSearch" type="search" placeholder="Search across N LUX 359..." />
+          <kbd>⌘ K</kbd>
+        </div>
+        <div class="header-actions">
+          <button class="usage-button" type="button"><span></span> 68% available</button>
+          <button class="header-icon" type="button" aria-label="Notifications">♢<i></i></button>
+          <span class="header-avatar">AM</span>
+        </div>
+      </header>
+
+      <div class="view-container">
+        <section class="app-view active" id="view-home">
+          <div class="welcome-row">
+            <div>
+              <p class="today" id="todayLabel">Monday, 7 December</p>
+              <h1>Good morning, Alex.</h1>
+              <p>What would you like to accomplish today?</p>
+            </div>
+            <button class="new-button" type="button" data-open-view="search">＋ <span>New conversation</span></button>
+          </div>
+
+          <div class="quick-grid">
+            <button class="quick-card blue-card" data-open-view="search" type="button">
+              <span class="quick-icon">⌕</span><div><b>Ask N LUX</b><small>Search and explain</small></div><i>→</i>
+            </button>
+            <button class="quick-card purple-card" data-open-view="research" type="button">
+              <span class="quick-icon">◎</span><div><b>Start research</b><small>Build a sourced report</small></div><i>→</i>
+            </button>
+            <button class="quick-card cyan-card" data-open-view="learning" type="button">
+              <span class="quick-icon">◆</span><div><b>Continue learning</b><small>Pick up your lessons</small></div><i>→</i>
+            </button>
+            <button class="quick-card gold-card" data-open-view="creation" type="button">
+              <span class="quick-icon">✦</span><div><b>Create content</b><small>Documents and visuals</small></div><i>→</i>
+            </button>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="dashboard-card recent-card">
+              <div class="card-heading"><div><small>WORKSPACE</small><h2>Recent conversations</h2></div><button type="button" data-open-view="search">View all</button></div>
+              <div class="conversation-list">
+                <button type="button" data-open-view="search"><span class="conversation-icon blue">⌕</span><div><b>Quantum computing fundamentals</b><small>AI Search · 18 minutes ago</small></div><i>→</i></button>
+                <button type="button" data-open-view="research"><span class="conversation-icon purple">◎</span><div><b>Renewable energy market report</b><small>Deep Research · Yesterday</small></div><i>→</i></button>
+                <button type="button" data-open-view="learning"><span class="conversation-icon cyan">◆</span><div><b>Calculus: differentiation</b><small>Learning Centre · 2 days ago</small></div><i>→</i></button>
+              </div>
+            </article>
+
+            <article class="dashboard-card progress-card">
+              <div class="card-heading"><div><small>PERSONAL GOALS</small><h2>This week</h2></div><button type="button" id="resetGoals">Reset</button></div>
+              <div class="goal-ring"><div><strong id="goalPercent">3</strong><span>of 5 goals</span></div></div>
+              <div class="goal-list">
+                <button class="goal-item complete" type="button" data-goal="Finish research notes"><span>✓</span><p>Finish research notes</p><small>Done</small></button>
+                <button class="goal-item complete" type="button" data-goal="Complete calculus quiz"><span>✓</span><p>Complete calculus quiz</p><small>Done</small></button>
+                <button class="goal-item" type="button" data-goal="Review 4 documents"><span>3</span><p>Review 4 documents</p><small>2 left</small></button>
+              </div>
+            </article>
+
+            <article class="dashboard-card activity-card">
+              <div class="card-heading"><div><small>ACTIVITY</small><h2>Workspace overview</h2></div><button type="button">This week⌄</button></div>
+              <div class="chart-bars" aria-label="Weekly activity chart">
+                <div><i style="height:38%"></i><span>M</span></div><div><i style="height:55%"></i><span>T</span></div><div><i style="height:46%"></i><span>W</span></div><div><i style="height:72%"></i><span>T</span></div><div><i style="height:62%"></i><span>F</span></div><div><i style="height:84%"></i><span>S</span></div><div><i style="height:68%"></i><span>S</span></div>
+              </div>
+              <div class="activity-summary"><span><b>12</b><small>Conversations</small></span><span><b>4</b><small>Documents</small></span><span><b>2h 18m</b><small>Learning</small></span></div>
+            </article>
+
+            <article class="dashboard-card projects-card">
+              <div class="card-heading"><div><small>PROJECTS</small><h2>Active work</h2></div><button type="button" data-open-view="projects">View all</button></div>
+              <div class="project-row"><span class="project-mark purple">R</span><div><b>Market expansion report</b><small>Research · Updated today</small></div><div class="progress"><i style="width:72%"></i></div><b>72%</b></div>
+              <div class="project-row"><span class="project-mark cyan">L</span><div><b>Physics revision plan</b><small>Learning · Updated yesterday</small></div><div class="progress"><i style="width:48%"></i></div><b>48%</b></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="app-view tool-view" id="view-search">
+          <div class="tool-heading"><div><p>AI WORKSPACE</p><h1>N LUX Search</h1></div><button class="new-button" type="button" id="clearChat">＋ New search</button></div>
+          <div class="search-workspace">
+            <aside class="history-panel">
+              <b>Recent</b>
+              <button class="history-item active" type="button"><span>Quantum computing</span><small>Today</small></button>
+              <button class="history-item" type="button"><span>Climate policy sources</span><small>Yesterday</small></button>
+              <button class="history-item" type="button"><span>Python data analysis</span><small>3 days ago</small></button>
+            </aside>
+            <div class="chat-panel">
+              <div class="chat-messages" id="chatMessages">
+                <div class="empty-chat"><div class="large-orb">N</div><h2>What would you like to know?</h2><p>Ask a question, attach a document or explore a topic.</p></div>
+              </div>
+              <div class="chat-composer">
+                <input id="chatFiles" type="file" accept="image/*,.pdf,.txt,.md,.csv,.doc,.docx,.rtf" multiple hidden />
+                <div class="chat-attachments" id="chatAttachments" aria-live="polite"></div>
+                <textarea id="chatInput" rows="2" placeholder="Ask N LUX anything..."></textarea>
+                <div><button type="button" id="attachChatFiles" title="Attach documents" aria-label="Attach documents">＋</button><button type="button" id="voiceInput" title="Voice input" aria-label="Voice input">◉</button><button class="composer-send" id="chatSend" type="button" aria-label="Send message">↑</button></div>
+                <small class="privacy-note">When AI is configured, your prompt and supported text-file contents are sent to OpenAI. Other attachments are not analyzed.</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="app-view tool-view" id="view-documents">
+          <div class="tool-heading">
+            <div><p>YOUR WORKSPACE</p><h1>Document library</h1></div>
+            <label class="new-button library-add-button" for="libraryFiles">＋ Add files</label>
+          </div>
+          <div class="upload-panel">
+            <input id="libraryFiles" type="file" accept="image/*,.pdf,.txt,.md,.csv,.tsv,.json,.doc,.docx,.rtf" multiple hidden />
+            <label class="upload-dropzone library-dropzone" id="libraryDropzone" for="libraryFiles">
+              <span>▤</span><b>Keep your files together</b>
+              <small>Choose or drop multiple documents. They’re saved only in this browser on this device.</small>
+              <span class="upload-button">Choose files</span>
+            </label>
+            <div class="library-toolbar">
+              <label for="librarySearch">Search files</label>
+              <input id="librarySearch" type="search" placeholder="Search by file name or type..." />
+              <span id="libraryCount" aria-live="polite"></span>
+            </div>
+            <div class="upload-list" id="libraryFileList" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="app-view tool-view" id="view-research">
+          <div class="tool-heading"><div><p>DEEP RESEARCH</p><h1>Research workspace</h1></div><button class="new-button" type="button" id="newResearch">＋ New project</button></div>
+          <div class="research-workspace">
+            <div class="research-steps">
+              <button class="active" type="button"><i>1</i><div><b>Research question</b><small>Define the central question</small></div><span>✓</span></button>
+              <button type="button"><i>2</i><div><b>Discover sources</b><small>Find relevant evidence</small></div></button>
+              <button type="button"><i>3</i><div><b>Compare evidence</b><small>Identify agreements and gaps</small></div></button>
+              <button type="button"><i>4</i><div><b>Generate report</b><small>Write a structured summary</small></div></button>
+            </div>
+            <div class="research-editor">
+              <small>RESEARCH QUESTION</small>
+              <input id="researchQuestion" type="text" value="How does renewable energy shape long-term economic development?" aria-label="Research question" />
+              <label>Objectives<textarea id="researchObjectives">Compare economic, employment and infrastructure outcomes across major renewable energy investments.</textarea></label>
+              <p class="research-status" id="researchStatus" aria-live="polite"></p>
+              <div class="research-actions"><button type="button" id="saveResearch">Save draft</button><button class="primary-action" type="button" id="continueResearch">Continue to sources →</button></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="app-view tool-view" id="view-learning">
+          <div class="tool-heading"><div><p>LEARNING CENTRE</p><h1>My learning</h1></div><button class="new-button" type="button" id="exploreSubjects">＋ Add a subject</button></div>
+          <div class="learning-grid">
+            <article class="subject-card" data-subject="Calculus and Functions"><span class="subject-icon purple">∑</span><small>MATHEMATICS</small><h2>Calculus and Functions</h2><p>KCSE · Form 4</p><div class="progress"><i style="width:68%"></i></div><b>68% complete</b><button type="button" class="subject-continue">Continue lesson</button></article>
+            <article class="subject-card" data-subject="Electricity and Magnetism"><span class="subject-icon cyan">ψ</span><small>PHYSICS</small><h2>Electricity and Magnetism</h2><p>GCSE · Year 11</p><div class="progress"><i style="width:42%"></i></div><b>42% complete</b><button type="button" class="subject-continue">Continue lesson</button></article>
+            <article class="subject-card" data-subject="Algorithms and Data"><span class="subject-icon blue">C</span><small>COMPUTER SCIENCE</small><h2>Algorithms and Data</h2><p>Undergraduate</p><div class="progress"><i style="width:21%"></i></div><b>21% complete</b><button type="button" class="subject-continue">Continue lesson</button></article>
+          </div>
+          <div class="lesson-panel" id="lessonPanel" hidden></div>
+        </section>
+
+        <section class="app-view tool-view" id="view-creation">
+          <div class="tool-heading"><div><p>CREATION STUDIO</p><h1>What will you create?</h1></div></div>
+          <div class="creation-grid">
+            <button type="button" data-create="document"><span>▤</span><b>Document</b><small>Reports, essays and proposals</small></button>
+            <button type="button" data-create="presentation"><span>▧</span><b>Presentation</b><small>Structured slide decks</small></button>
+            <button type="button" data-create="image"><span>◫</span><b>Image concept</b><small>Create a downloadable SVG concept</small></button>
+            <button type="button" data-create="data"><span>⌘</span><b>Data visualisation</b><small>Start with a chart-ready CSV</small></button>
+          </div>
+        </section>
+
+        <section class="app-view tool-view" id="view-projects"><div class="tool-heading"><div><p>WORKSPACE</p><h1>Project Manager</h1></div><button class="new-button" type="button" id="addProject">＋ New project</button></div><div class="project-manager" id="projectList"></div></section>
+        <section class="app-view tool-view" id="view-vision">
+          <div class="tool-heading"><div><p>VISION</p><h1>Image & document understanding</h1></div></div>
+          <div class="upload-panel">
+            <input id="visionFiles" type="file" accept="image/*,.pdf,.txt,.md,.csv,.doc,.docx,.rtf" multiple hidden />
+            <label class="upload-dropzone" id="visionDropzone" for="visionFiles">
+              <span>◉</span><b>Drop images or documents here</b>
+              <small>or browse to select multiple files. Files stay on this device.</small>
+              <span class="upload-button">Choose files</span>
+            </label>
+            <div class="upload-list" id="visionFileList" aria-live="polite"></div>
+          </div>
+        </section>
+        <section class="app-view tool-view" id="view-code"><div class="tool-heading"><div><p>CODE</p><h1>Code workspace</h1></div></div><div class="code-panel"><aside><b>FILES</b><button class="active" type="button">main.py</button><button type="button">README.md</button></aside><pre><code><span>1</span>  def analyse_data(values):
+<span>2</span>      return {
+<span>3</span>          "count": len(values),
+<span>4</span>          "total": sum(values),
+<span>5</span>      }</code></pre></div></section>
+        <section class="app-view tool-view" id="view-data">
+          <div class="tool-heading"><div><p>DATA ANALYTICS</p><h1>Data workspace</h1></div></div>
+          <div class="upload-panel">
+            <input id="dataFiles" type="file" accept=".csv,.tsv,.json,text/csv,application/json,text/tab-separated-values" multiple hidden />
+            <label class="upload-dropzone" id="dataDropzone" for="dataFiles">
+              <span>▥</span><b>Drop datasets here</b>
+              <small>CSV, TSV and JSON files. Select multiple datasets to review them together.</small>
+              <span class="upload-button">Choose datasets</span>
+            </label>
+            <div class="upload-list data-file-list" id="dataFileList" aria-live="polite"></div>
+          </div>
+        </section>
+        <section class="app-view tool-view" id="view-labs"><div class="tool-heading"><div><p>SCIENTIFIC LABS</p><h1>Scientific Laboratories</h1></div></div><div class="placeholder-panel"><span>⚗</span><h2>Explore scientific concepts</h2><p>Interactive simulations will appear in this workspace.</p></div></section>
+        <section class="app-view tool-view" id="view-settings"><div class="tool-heading"><div><p>ACCOUNT</p><h1>Settings</h1></div></div>        <div class="account-panel">
+          <p id="cloudStatus" role="status">Checking cloud connection…</p>
+          <form id="authForm">
+            <label>Email<input id="authEmail" type="email" autocomplete="email" required /></label>
+            <label>Password<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required /></label>
+            <div><button type="submit" id="signInButton">Sign in</button><button type="button" id="signUpButton">Create account</button></div>
+          </form>
+          <button type="button" id="signOutButton" hidden>Sign out</button>
+        </div>
+        <div class="settings-panel"><button type="button" data-setting="name"><span>Personal information</span><i id="settingsName">Alex Morgan ›</i></button><button type="button" data-setting="language"><span>Language and region</span><i>English (US) ›</i></button><button type="button" data-setting="privacy"><span>Privacy and security</span><i>Local and cloud ›</i></button><button type="button" data-setting="subscription"><span>Subscription</span><i>Free plan ›</i></button></div></section>
+        <section class="app-view tool-view" id="view-help">
+          <div class="tool-heading"><div><p>SUPPORT</p><h1>Help centre</h1></div></div>
+          <div class="settings-panel help-panel">
+            <details><summary>Where are my uploaded files stored?</summary><p>Files are stored in this browser on this device. Open Documents to search, download, or delete them. If you attach a supported text file in AI chat, its contents are sent to OpenAI. Clearing browser data removes local files.</p></details>
+            <details><summary>Can the app answer questions with AI?</summary><p>Not yet. This demo has no AI provider or server configured. Search and file attachments are local interface features and are not sent to an AI service.</p></details>
+            <details><summary>How do I keep my work?</summary><p>Projects, research drafts, goals, and lesson progress are saved in this browser. Download created files from Creation Studio and keep a separate backup.</p></details>
+            <a class="help-contact" href="mailto:support@nlux359.com">Contact support</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
